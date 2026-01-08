@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    background: #070b14;
+    color: white;
+    font-family: Poppins, sans-serif;
+}
+
+.navbar {
+    background: #0f1626;
+    padding: 18px 30px;
+    font-size: 26px;
+    color: #4ddbff;
+}
+
+.center {
+    text-align: center;
+    padding-top: 70px;
+}
+
+.scan-box {
+    margin: auto;
+    margin-top: 40px;
+    width: 250px;
+    height: 350px;
+    background: #111b2f;
+    border-radius: 20px;
+    border: 2px solid rgba(77, 219, 255, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: pulse 2s infinite;
+}
+
+.fingerprint-icon {
+    font-size: 120px;
+    color: #4ddbff;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 5px #4ddbff;
+    }
+    50% {
+        box-shadow: 0 0 20px #4ddbff;
+    }
+    100% {
+        box-shadow: 0 0 5px #4ddbff;
+    }
+}
+
+.btn {
+    margin-top: 30px;
+    background: #4ddbff;
+    color: black;
+    padding: 12px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    font-weight: 600;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.back-link {
+    color: #4ddbff;
+    text-decoration: none;
+}
+.status {
+  margin-top: 25px;
+  font-size: 20px;
+  text-align: center;
+  color: #00ff99;
+}
